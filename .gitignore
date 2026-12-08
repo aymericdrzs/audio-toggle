@@ -1,0 +1,4 @@
+bin/
+src/ico/
+*.exe
+*.pdb
